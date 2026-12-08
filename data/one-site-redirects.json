@@ -1,0 +1,218 @@
+{
+ "_note": "One-site redirects (RN's plan, approved Dec 7, 2026): every Institutions of One edition, case record and interactive that moved to the reader answers here with a permanent redirect to the same piece on the reader. Read by next.config.mjs. The platform pages (assess, dashboard, login, research, partner, contact, privacy, u/*), the other Observatory pages (apply, countercases, documentation, episodes, evidence, findings, guest, resources, teaching, timeline) and the three held tools stay on this site. Goes live only after RN approves the reader preview (the release pause since Oct 30).",
+ "readerOrigin": "https://institutions-of-one-reader.vercel.app",
+ "redirects": [
+  {
+   "from": "/edit",
+   "to": "/stories"
+  },
+  {
+   "from": "/edit/001",
+   "to": "/stories/edition-001"
+  },
+  {
+   "from": "/edit/002",
+   "to": "/stories/edition-002"
+  },
+  {
+   "from": "/edit/003",
+   "to": "/stories/edition-003"
+  },
+  {
+   "from": "/edit/004",
+   "to": "/stories/edition-004"
+  },
+  {
+   "from": "/edit/005",
+   "to": "/stories/edition-005"
+  },
+  {
+   "from": "/edit/006",
+   "to": "/stories/edition-006"
+  },
+  {
+   "from": "/edit/007",
+   "to": "/stories/edition-007"
+  },
+  {
+   "from": "/edit/008",
+   "to": "/stories/edition-008"
+  },
+  {
+   "from": "/edit/009",
+   "to": "/stories/edition-009"
+  },
+  {
+   "from": "/observatory",
+   "to": "/cases"
+  },
+  {
+   "from": "/observatory/suzie-reider",
+   "to": "/cases/suzie-reider"
+  },
+  {
+   "from": "/observatory/kenny-gold",
+   "to": "/cases/kenny-gold"
+  },
+  {
+   "from": "/observatory/steven-bartlett",
+   "to": "/cases/steven-bartlett"
+  },
+  {
+   "from": "/observatory/ashley-rudder",
+   "to": "/cases/ashley-rudder"
+  },
+  {
+   "from": "/observatory/gordon-glenister",
+   "to": "/cases/gordon-glenister"
+  },
+  {
+   "from": "/observatory/claire-zau",
+   "to": "/cases/claire-zau"
+  },
+  {
+   "from": "/observatory/brad-keywell",
+   "to": "/cases/brad-keywell"
+  },
+  {
+   "from": "/observatory/klitos-teklos",
+   "to": "/cases/klitos-teklos"
+  },
+  {
+   "from": "/observatory/charlotte-tansill",
+   "to": "/cases/charlotte-tansill"
+  },
+  {
+   "from": "/observatory/kunal-shah",
+   "to": "/cases/kunal-shah"
+  },
+  {
+   "from": "/observatory/mo-gawdat",
+   "to": "/cases/mo-gawdat"
+  },
+  {
+   "from": "/observatory/josephus-allmond",
+   "to": "/cases/josephus-allmond"
+  },
+  {
+   "from": "/observatory/peter-diamandis",
+   "to": "/cases/peter-diamandis"
+  },
+  {
+   "from": "/observatory/noubar-afeyan",
+   "to": "/cases/noubar-afeyan"
+  },
+  {
+   "from": "/observatory/nadir-godrej",
+   "to": "/cases/nadir-godrej"
+  },
+  {
+   "from": "/observatory/mrbeast",
+   "to": "/cases/mrbeast"
+  },
+  {
+   "from": "/observatory/emma-chamberlain",
+   "to": "/cases/emma-chamberlain"
+  },
+  {
+   "from": "/observatory/huda-kattan",
+   "to": "/cases/huda-kattan"
+  },
+  {
+   "from": "/observatory/marques-brownlee",
+   "to": "/cases/marques-brownlee"
+  },
+  {
+   "from": "/observatory/pieter-levels",
+   "to": "/cases/pieter-levels"
+  },
+  {
+   "from": "/observatory/jack-conte",
+   "to": "/cases/jack-conte"
+  },
+  {
+   "from": "/observatory/colin-samir",
+   "to": "/cases/colin-samir"
+  },
+  {
+   "from": "/observatory/alex-cooper",
+   "to": "/cases/alex-cooper"
+  },
+  {
+   "from": "/observatory/codie-sanchez",
+   "to": "/cases/codie-sanchez"
+  },
+  {
+   "from": "/observatory/gary-vaynerchuk",
+   "to": "/cases/gary-vaynerchuk"
+  },
+  {
+   "from": "/observatory/alexandr-wang",
+   "to": "/cases/alexandr-wang"
+  },
+  {
+   "from": "/observatory/mustafa-suleyman",
+   "to": "/cases/mustafa-suleyman"
+  },
+  {
+   "from": "/observatory/cathy-hackl",
+   "to": "/cases/cathy-hackl"
+  },
+  {
+   "from": "/observatory/jane-gilbert",
+   "to": "/cases/jane-gilbert"
+  },
+  {
+   "from": "/observatory/darren-murph",
+   "to": "/cases/darren-murph"
+  },
+  {
+   "from": "/observatory/linda-fisher",
+   "to": "/cases/linda-fisher"
+  },
+  {
+   "from": "/observatory/jony-ive",
+   "to": "/cases/jony-ive"
+  },
+  {
+   "from": "/observatory/astro-teller",
+   "to": "/cases/astro-teller"
+  },
+  {
+   "from": "/observatory/marc-lore",
+   "to": "/cases/marc-lore"
+  },
+  {
+   "from": "/observatory/shonda-rhimes",
+   "to": "/cases/shonda-rhimes"
+  },
+  {
+   "from": "/observatory/simon-cook",
+   "to": "/cases/simon-cook"
+  },
+  {
+   "from": "/observatory/marc-pritchard",
+   "to": "/cases/marc-pritchard"
+  },
+  {
+   "from": "/observatory/reid-hoffman",
+   "to": "/cases/reid-hoffman"
+  },
+  {
+   "from": "/observatory/fei-fei-li",
+   "to": "/cases/fei-fei-li"
+  },
+  {
+   "from": "/observatory/neri-oxman",
+   "to": "/cases/neri-oxman"
+  },
+  {
+   "from": "/observatory/brian-may",
+   "to": "/cases/brian-may"
+  },
+  {
+   "from": "/observatory/dependencies",
+   "to": "/cases/dependencies"
+  }
+ ]
+}

@@ -11,6 +11,10 @@ const releaseReview = reviewRenderFor(process.env);
 const releasedIds = publicIds(releases, releaseBuildDate, releaseReview);
 // Tools: the /tools route files are named page.tools.tsx and layout.tools.tsx. They join the build only while at least one
 // tool is public, so a held tool has no page, no route and no script in the build output.
+// One site (RN's plan, approved Dec 7, 2026): the editions, case records and the Dependency Explorer moved to the reader.
+// Each old address answers with a permanent (308) redirect to the same piece there (data/one-site-redirects.json).
+const oneSite = JSON.parse(readFileSync(new URL("./data/one-site-redirects.json", import.meta.url), "utf8"));
+const oneSiteRedirects = oneSite.redirects.map(({ from, to }) => ({ source: from, destination: `${oneSite.readerOrigin}${to}`, permanent: true }));
 const anyToolPublic = releases.pieces.some((p) => p.kind === "tool" && releasedIds.includes(p.id));
 
 /** @type {import('next').NextConfig} */
@@ -21,7 +25,7 @@ const nextConfig = {
   poweredByHeader: false,
   async redirects() {
     // Browsers and crawlers request /favicon.ico regardless of <link rel="icon">.
-    return [{ source: "/favicon.ico", destination: "/icon-v2.svg", permanent: true }];
+    return [{ source: "/favicon.ico", destination: "/icon-v2.svg", permanent: true }, ...oneSiteRedirects];
   },
   async headers() {
     return [

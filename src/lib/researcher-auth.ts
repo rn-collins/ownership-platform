@@ -1,7 +1,9 @@
 import { getUser } from "@/lib/supabase/server";
 
+// Researcher admin allowlist: comma-separated emails in the RESEARCHER_EMAILS
+// environment variable. No default: when it is unset, nobody is a researcher.
 function authorizedEmails() {
-  return new Set((process.env.RESEARCHER_EMAILS ?? "collins.ra@northeastern.edu,rayven.nikkita.collins@gmail.com")
+  return new Set((process.env.RESEARCHER_EMAILS ?? "")
     .split(",")
     .map((email) => email.trim().toLowerCase())
     .filter(Boolean));

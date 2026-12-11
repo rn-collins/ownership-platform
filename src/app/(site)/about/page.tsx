@@ -25,7 +25,7 @@ export default function AboutPage() {
     <main className="about-page">
       <p className="eyebrow">Institutions of One · About</p>
       <h1>A research project about what people build, carry, control, and continue.</h1>
-      <p className="about-credential">RN Collins · storytelling strategist, content and experiential producer, resident neuroscientist and design technologist · M.S. Anatomy &amp; Neurobiology, Boston University</p>
+      <p className="about-credential">RN Collins · Neuroscientist, builder and knowledge content creator · M.S. Anatomy &amp; Neurobiology, Boston University</p>
       <p className="lede">
         Institutions of One began with a simple observation: organizations routinely measure reach, productivity, and
         performance, but rarely measure whether the value a person creates becomes portable, durable, and meaningfully

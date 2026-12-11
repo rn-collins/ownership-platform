@@ -25,7 +25,6 @@ export const PORTFOLIO_LABEL = "RN Collins, selected work";
 export const PROFILE_LINKS = [
   { id: "linkedin", platform: "LinkedIn", handle: "RN Collins", href: LINKEDIN_URL },
   { id: "instagram", platform: "Instagram", handle: "@rn_collins", href: "https://www.instagram.com/rn_collins/" },
-  { id: "x", platform: "X", handle: "@renaissancex2m3", href: "https://x.com/renaissancex2m3" },
   { id: "tiktok", platform: "TikTok", handle: "@renaissancex2m3", href: "https://www.tiktok.com/@renaissancex2m3" },
   { id: "bluesky", platform: "Bluesky", handle: "@rncollins.bsky.social", href: "https://bsky.app/profile/rncollins.bsky.social" },
   { id: "youtube", platform: "YouTube", handle: "@Renaissance-Woman-3000", href: "https://www.youtube.com/@Renaissance-Woman-3000" },

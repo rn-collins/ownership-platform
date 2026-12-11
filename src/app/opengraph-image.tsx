@@ -1,63 +1,21 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
-export const alt = "Institutions of One: what people build, carry, control, and continue";
+// Site-level link preview (home and default for every page that points at /opengraph-image).
+// RN's Dec 10, 2026 pick: Institutions of One option A, built in the RN Collins studio
+// (brand/link-previews/FINAL-2026-12-10). The PNG lives in public/og; this route serves it unchanged in size.
+export const alt =
+  "Institutions of One by RN Collins: What will still be yours when the job, platform, or title changes? Build, carry, control, continue.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-export default function OpenGraphImage() {
+export default async function OpenGraphImage() {
+  const png = await readFile(join(process.cwd(), "public/og/institutions-of-one-2026-12-10.png"));
+  const src = `data:image/png;base64,${png.toString("base64")}`;
   return new ImageResponse(
-    <div
-      style={{
-        width: "100%",
-        height: "100%",
-        display: "flex",
-        background: "#f4efe5",
-        color: "#11100e",
-        fontFamily: "Arial, Helvetica, sans-serif",
-      }}
-    >
-      <div
-        style={{
-          width: 350,
-          height: "100%",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          background: "#11100e",
-          color: "#dfff00",
-          fontSize: 190,
-          fontWeight: 900,
-          letterSpacing: "-0.1em",
-          paddingRight: 20,
-        }}
-      >
-        I/1
-      </div>
-      <div
-        style={{
-          flex: 1,
-          display: "flex",
-          flexDirection: "column",
-          justifyContent: "space-between",
-          padding: "62px 66px 54px",
-        }}
-      >
-        <div style={{ display: "flex", fontSize: 20, fontWeight: 900, letterSpacing: "0.16em", textTransform: "uppercase" }}>
-          A research and editorial project by RN Collins
-        </div>
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ display: "flex", fontFamily: "Georgia, serif", fontSize: 84, lineHeight: 0.92, letterSpacing: "-0.045em" }}>
-            Institutions
-          </div>
-          <div style={{ display: "flex", fontFamily: "Georgia, serif", fontSize: 84, lineHeight: 0.92, letterSpacing: "-0.045em" }}>
-            of One
-          </div>
-        </div>
-        <div style={{ display: "flex", fontSize: 27, lineHeight: 1.28, maxWidth: 700 }}>
-          What people build. What they can carry. What they control. What can continue.
-        </div>
-      </div>
-    </div>,
+    // eslint-disable-next-line @next/next/no-img-element
+    <img src={src} width={1200} height={630} alt="" style={{ width: 1200, height: 630 }} />,
     size,
   );
 }

@@ -253,3 +253,6 @@ li[id^="source-"]>a{display:inline-block;padding-block:4px}
 .profile-row{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 22px}
 .profile-row a{display:inline-flex;align-items:center;min-height:32px;padding-block:2px;font-size:14px;color:#ddd6c8;text-decoration:underline;text-underline-offset:3px}
 .profile-row a:hover{color:var(--i1-paper);text-decoration-thickness:2px}
+
+/* Dec 23, 2026: the home page's text links were under 24 px tall; a 24 px minimum keeps the underline where it was */
+.hero-link,.sec-link{display:inline-flex;align-items:flex-end;min-height:24px}

@@ -14,6 +14,5 @@ export function SiteFooter() {
       <div className="foot-col"><span className="foot-h">Connect</span><a href="/contact">Connect with RN</a><a href={PORTFOLIO_URL} target="_blank" rel="noopener noreferrer">{PORTFOLIO_LABEL}<span className="sr-only"> (opens in a new tab)</span></a><a href="/privacy">Privacy</a></div>
     </div>
     <div className="foot-connect"><span className="foot-h">Connect with RN Collins</span><ProfileLinks variant="row" /></div>
-    <p className="foot-copy">© {new Date().getFullYear()} RN Collins · Research and editorial work</p>
-  <p><a href="https://github.com/rn-collins/ownership-platform" target="_blank" rel="noopener noreferrer">View source on GitHub ↗</a></p></footer>;
+    <p className="foot-copy">© {new Date().getFullYear()} RN Collins · Research and editorial work</p></footer>;
 }
